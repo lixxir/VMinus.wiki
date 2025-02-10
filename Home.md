@@ -25,8 +25,12 @@ All VMinus files are nicknamed "visions" short for re-visions. Depending on what
 * Enchantment visions go in data/visions/enchantments
 * Creative Tab visions go in _data/visions/creative_tabs_
 
+***
+
 ### Creating the File
 For this tutorial, we'll be modifying an item, so our first file will go in config/visions/items (if you're using a datapack, it'd be data/visions/items). We start by creating a file in that location under the name "test" (or whatever you want to call it) and then it in ".json". With your "test.json" file, you can open it up in any text editor to begin adding properties (however, Visual Studio is recommended as it will correct invalid syntax). 
+
+***
 
 ### Deciding what the Vision Applies To
 The next step once the file is open, is to decide what we want the vision to apply to. For demonstration, we'll be going with "minecraft:diamond". Once we decide what we want the vision to apply to (in this case minecraft:diamond), we add a new element written as "item":"minecraft:diamond". Your file should look like this:
@@ -36,6 +40,8 @@ The next step once the file is open, is to decide what we want the vision to app
 }
 ```
 _For items we do "item", but for blocks it would be "block" and so on._
+
+***
 
 ### Vision Properties
 Next, we decide what we want to change about the item. In this case we are going to change the "durability", "has_glint", and "max_stack_size" properties. All of these properties would be added like so:
@@ -49,4 +55,6 @@ Next, we decide what we want to change about the item. In this case we are going
 ```
 _For future reference, max_stack_size and durability are considered integer properties, while has_glint is considered a boolean property_
 
-All we do next is run the game, and voila! The diamond now has 512 durability, shines like it has an enchantment, and has a max stack size of 1. If you want to change other properties, check out the other wiki pages on properties, and if you want to change other features like blocks or entities, check out those ones too.
+All we do next is run the game, and voila! The diamond now has 512 durability, shines like it has an enchantment, and has a max stack size of 1. 
+
+If you want to change other properties, check out the other wiki pages on properties, and if you want to change other features like blocks or entities, check out those ones too.
