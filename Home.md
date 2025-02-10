@@ -10,25 +10,25 @@
 All VMinus files are nicknamed "visions" short for re-visions. Depending on what you are modifying, they are located in different areas. Below is a list of where they can be found:
 
 **FOR CONFIGS:**
-* Item visions go in config/visions/items
-* Block visions go in config/visions/blocks
-* Entity visions go in config/visions/entities
-* Effect visions go in config/visions/effects
-* Enchantment visions go in config/visions/enchantments
-* Creative Tab visions go in config/visions/creative_tabs
+* Item visions go in _config/visions/items_
+* Block visions go in _config/visions/blocks_
+* Entity visions go in _config/visions/entities_
+* Effect visions go in _config/visions/effects_
+* Enchantment visions go in _config/visions/enchantments_
+* Creative Tab visions go in _config/visions/creative_tabs_
 
 **FOR DATAPACKS:**
-* Item visions go in data/visions/items
-* Block visions go in data/visions/blocks
-* Entity visions go in data/visions/entities
-* Effect visions go in data/visions/effects
-* Enchantment visions go in data/visions/enchantments
+* Item visions go in _data/visions/items_
+* Block visions go in _data/visions/blocks_
+* Entity visions go in _data/visions/entities_
+* Effect visions go in _data/visions/effects_
+* Enchantment visions go in _data/visions/enchantments_
 * Creative Tab visions go in _data/visions/creative_tabs_
 
 ***
 
 ### Creating the File
-For this tutorial, we'll be modifying an item, so our first file will go in config/visions/items (if you're using a datapack, it'd be data/visions/items). We start by creating a file in that location under the name "test" (or whatever you want to call it) and then it in ".json". With your "test.json" file, you can open it up in any text editor to begin adding properties (however, Visual Studio is recommended as it will correct invalid syntax). 
+For this tutorial, we'll be modifying an item, so our first file will go in _config/visions/items_ (if you're using a datapack, it'd be _data/visions/items_). We start by creating a file in that location under the name "test" (or whatever you want to call it) and then it in ".json". With your "test.json" file, you can open it up in any text editor to begin adding properties (however, Visual Studio is recommended as it will correct invalid syntax). 
 
 ***
 
