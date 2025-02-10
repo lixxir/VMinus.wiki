@@ -77,4 +77,4 @@ Okay, so you got the vision working (hopefully!) and want to apply it to multipl
 ```
 The name of the list is simply the plural form of the feature, E.g. "items", "blocks", "entities", etc. To add more entries, you simply just keep adding values inside the list in quotes, and separate them with commas.
 
-That is all for the tutorial. If you wish to add other [Vision Properties](https://github.com/lixxir/VMinus/wiki/Vision-Properties) or look at other more advanced features like conditions, then check out the rest of the wiki!
+That is all for the tutorial. If you wish to add other [properties](https://github.com/lixxir/VMinus/wiki/Vision-Properties) or look at other more advanced features like conditions, then check out the rest of the wiki!
