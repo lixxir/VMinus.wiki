@@ -1,1 +1,1 @@
-**VMinus** is a mod that can edit, remove, and replace items, blocks, entities, and more (vanilla or modded) data driven or config driven with .json files.
+**VMinus** is a mod that allows users to extensively modify many of the games features with simple config or data JSON.
