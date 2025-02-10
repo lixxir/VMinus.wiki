@@ -1,6 +1,6 @@
 # About [THIS WIKI DOES NOT APPLY TO THE CURRENT VERSION. IGNORE]
 
-**VMinus** is a mod for Minecraft that allows users to extensively modify many of the games features with simple config or data JSON files.
+**VMinus** is a mod for Minecraft that allows users to extensively modify many of the games features with easy-to-learn config or data JSON files.
 
 
 # Getting Started
@@ -9,10 +9,30 @@
 
 All VMinus files are nicknamed "visions" short for re-visions. Depending on what you are modifying, they are located in different areas. Below is a list of where they can be found:
 
-**FOR CONFIGS**
+**FOR CONFIGS:**
 * Item visions go in config/visions/items
 * Block visions go in config/visions/blocks
 * Entity visions go in config/visions/entities
 * Effect visions go in config/visions/effects
 * Enchantment visions go in config/visions/enchantments
 * Creative Tab visions go in config/visions/creative_tabs
+
+**FOR DATAPACKS:**
+* Item visions go in data/visions/items
+* Block visions go in data/visions/blocks
+* Entity visions go in data/visions/entities
+* Effect visions go in data/visions/effects
+* Enchantment visions go in data/visions/enchantments
+* Creative Tab visions go in _data/visions/creative_tabs_
+
+### Creating the File
+For this tutorial, we'll be modifying an item, so our first file will go in config/visions/items (if you're using a datapack, it'd be data/visions/items). We start by creating a file in that location under the name "test" (or whatever you want to call it) and then it in ".json". With your "test.json" file, you can open it up in any text editor to begin adding properties (however, Visual Studio is recommended as it will correct invalid syntax). 
+
+### Deciding what the Vision Applies To
+The next step once the file is open, is to decide what we want the vision to apply to. For demonstration, we'll be going with "minecraft:diamond". Once we decide what we want the vision to apply to (in this case minecraft:diamond), we add a new property called "item":"minecraft:diamond". Your file should look like this:
+```json
+{
+  "item": "minecraft:diamond"
+}
+```
+_For items we do "item", but for blocks it would be "block" and so on._
