@@ -3,5 +3,5 @@ Vision properties are simply defined as any property in a Vision File that modif
 
 ***
 
-## Item Vision Properties
-### Integer Properties
+# Item Vision Properties
+## Integer Properties
