@@ -4,7 +4,6 @@ Vision properties are simply defined as any property in a Vision File that modif
 # Item Properties
 
 ## Integer Properties
-Any property that is a number without a decimal point.
 
 ### max_damage
 Defines the max damage of an item. Value cannot go below 0.
