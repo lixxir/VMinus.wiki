@@ -53,9 +53,9 @@ Next, we decide what we want to change about the item. In this case we are going
   "max_stack_size": 1
 }
 ```
-_For future reference, "max_stack_size" and "durability" are considered integer properties, while "has_glint" is considered a boolean property_
+_For future reference, "max_stack_size" and "max_damage" are considered integer properties, while "has_glint" is considered a boolean property_
 
-All we do next is run the game, and voila! The diamond now has 512 durability, shines like it has an enchantment, and has a max stack size of 1. 
+All we do next is run the game, and voila! The diamond now has 512 max damage, shines like it has an enchantment, and has a max stack size of 1. 
 
 If you want to change other properties, check out the other wiki pages on properties, and if you want to change other features like blocks or entities, check out those ones too.
 
