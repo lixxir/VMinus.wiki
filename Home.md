@@ -44,16 +44,16 @@ _For items we do "item", but for blocks it would be "block" and so on._
 ***
 
 ### Defining Vision Properties
-Next, we decide what we want to change about the item. In this case we are going to change the "durability", "has_glint", and "max_stack_size" properties. All of these properties would be added like so:
+Next, we decide what we want to change about the item. In this case we are going to change the "max_damage", "has_glint", and "max_stack_size" properties. All of these properties would be added like so:
 ```json
 {
   "item": "minecraft:diamond",
-  "durability": 512,
+  "max_damage": 512,
   "has_glint": true,
   "max_stack_size": 1
 }
 ```
-_For future reference, max_stack_size and durability are considered integer properties, while has_glint is considered a boolean property_
+_For future reference, "max_stack_size" and "durability" are considered integer properties, while "has_glint" is considered a boolean property_
 
 All we do next is run the game, and voila! The diamond now has 512 durability, shines like it has an enchantment, and has a max stack size of 1. 
 
