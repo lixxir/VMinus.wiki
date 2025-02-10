@@ -47,7 +47,7 @@ _For items we do "item", but for blocks it would be "block" and so on._
 Next, we decide what we want to change about the item. In this case we are going to change the "durability", "has_glint", and "max_stack_size" properties. All of these properties would be added like so:
 ```json
 {
-  "item" :  "minecraft:diamond",
+  "item": "minecraft:diamond",
   "durability": 512,
   "has_glint": true,
   "max_stack_size": 1
@@ -58,3 +58,21 @@ _For future reference, max_stack_size and durability are considered integer prop
 All we do next is run the game, and voila! The diamond now has 512 durability, shines like it has an enchantment, and has a max stack size of 1. 
 
 If you want to change other properties, check out the other wiki pages on properties, and if you want to change other features like blocks or entities, check out those ones too.
+
+***
+
+### Applying Vision to Multiple Features
+Okay, so you got the vision working (hopefully!) and want to apply it to multiple features without repeating code, well you can do that with feature lists. For demonstration, let's say we want the vision to apply to both the diamond and the diamond sword, which would be written as such:
+
+```json
+{
+  "items": [
+    "minecraft:diamond",
+    "minecraft:diamond_sword"
+  ],
+  "durability": 512,
+  "has_glint": true,
+  "max_stack_size": 1
+}
+```
+The name of the list is simply the plural form of the feature, E.g. "items", "blocks", "entities", etc. To add more entries, you simply just keep adding values inside the list in quotes, and separate them with commas.
