@@ -43,7 +43,7 @@ _For items we do "item", but for blocks it would be "block" and so on._
 
 ***
 
-### Vision Properties
+### Defining Vision Properties
 Next, we decide what we want to change about the item. In this case we are going to change the "durability", "has_glint", and "max_stack_size" properties. All of these properties would be added like so:
 ```json
 {
