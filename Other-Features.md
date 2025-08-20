@@ -2,9 +2,6 @@
 
 # New Tags
 
-# .opus Support
-VMinus supports the use of .opus files for mod optimization.
-
 # Item Inspecting
 Items can be given tooltip inspections by adding lang entries formatted as such:
 ```json
