@@ -12,4 +12,4 @@ Items can be given tooltip inspections by adding lang entries formatted as such:
  "item.minecraft.apple.inspection.1": "Test inspection line 1!",
  "item.minecraft.apple.flavor": "Test flavor!"
 ```
-![alt](https://imgur.com/a/OKFwNnN)
+![alt](https://i.imgur.com/UKup7Sp.png)
